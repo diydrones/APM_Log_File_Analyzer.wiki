@@ -7,3 +7,7 @@ Assuming you have the GPS data enabled then the APM Log Analyser will calculate 
 You can see similar information for each flight mode:
 
 ![Mode Summary](http://apmloganalyser.x10host.com/Documentation/ModeSummary_Dist.jpg)
+
+We can also see a lot of details about Auto Missions
+
+![Mission Measurements](http://apmloganalyser.x10host.com/Documentation/Mission%20Measurements.jpg)
