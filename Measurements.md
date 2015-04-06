@@ -3,3 +3,7 @@ The Log file can create a lot of data, and as always you should carefully consid
 Assuming you have the GPS data enabled then the APM Log Analyser will calculate the Distance travelled and the maximum distance from the pilot. This can be see like this:
 
 ![OverallFlightSummary](http://apmloganalyser.x10host.com/Documentation/OverallFlightSummary_Dist.jpg)
+
+You can see similar information for each flight mode:
+
+![Mode Summary](http://apmloganalyser.x10host.com/Documentation/ModeSummary_Dist.jpg)
