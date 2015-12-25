@@ -1,8 +1,10 @@
 **Installing On Windows 7 or higher.**
+
 For Windows 7 or higher users installation is simple, just download and install the program and allow it to update.
 The installation files can be found TODO here:
 
 **Installing on Window XP**
+
 _Microsoft have not supported Windows XP while using the Click Once installer for some time so for XP we need to take a different approach when setting up the APM Log File Analyser_
 
 _Microsoft have now also stopped supporting windows XP (June 2015), from a fresh install of Windows XP the APM Log File Analyser will not execute correctly and Windows Updates no longer work._
@@ -12,15 +14,19 @@ From a fresh install of Windows XP you must install the following updates manual
 ...you will have to download the full install packages as the web installers will not work at this stage.
 
 * Install Windows XP Service Pack 2
+
 .        https://www.microsoft.com/en-gb/download/confirmation.aspx?id=28
 
 * Install Windows XP Service Pack 3
+
 .        https://www.microsoft.com/en-gb/download/details.aspx?id=24
 
-. at this stage Windows Updates should start working but this can be very slow, so I suggest we...
+-- at this stage Windows Updates should start working but this can be very slow, so I suggest we...
 
 * Install .Net v3.5
+
 .        https://www.microsoft.com/en-gb/download/confirmation.aspx?id=25150
 
 * Install .Net v4.0
+
 .        https://www.microsoft.com/en-gb/download/details.aspx?id=17718
