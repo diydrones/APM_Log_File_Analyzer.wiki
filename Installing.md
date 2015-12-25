@@ -9,13 +9,13 @@ So from a fresh install of Windows XP you must install the following updates man
 - you will have to download these files from another PC because the old I.E.v6 will not support modern day web pages.
 - you will have to download the full install packages as the web installers will not work at this stage.
 * Install Windows XP Service Pack 2
-        https://www.microsoft.com/en-gb/download/confirmation.aspx?id=28
+-        https://www.microsoft.com/en-gb/download/confirmation.aspx?id=28
 * Install Windows XP Service Pack 3
-        https://www.microsoft.com/en-gb/download/details.aspx?id=24
+-        https://www.microsoft.com/en-gb/download/details.aspx?id=24
 
 - at this stage Windows Updates should start working but this can be very slow, so I suggest we...
 
 * Install .Net v3.5
-        https://www.microsoft.com/en-gb/download/confirmation.aspx?id=25150
+-        https://www.microsoft.com/en-gb/download/confirmation.aspx?id=25150
 * Install .Net v4.0
-        https://www.microsoft.com/en-gb/download/details.aspx?id=17718
+-        https://www.microsoft.com/en-gb/download/details.aspx?id=17718
