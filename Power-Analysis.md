@@ -15,6 +15,12 @@ As we look down the text based analysis we can see the activation of the Battery
 
 ![FailSafe Settings](http://apmloganalyser.x10host.com/Documentation/Battery Fail Safe - Text.jpg)
 
+At the bottom of the text based analysis we can see a power summary.
+
+![FailSafe Settings](http://apmloganalyser.x10host.com/Documentation/Power Summary.jpg)
+
+
+
 Using the Power Analysis graph we can clearly see the fall of the Main Battery Voltage.
 
 ![FailSafe Settings](http://apmloganalyser.x10host.com/Documentation/Power Chart.jpg)
