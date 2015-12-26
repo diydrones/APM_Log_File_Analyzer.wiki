@@ -31,7 +31,7 @@ From a fresh install of Windows XP you must install the following updates manual
 
 .        https://www.microsoft.com/en-gb/download/details.aspx?id=17718
 
-* Install the APM Log File Analyser **for Windows XP**
+* Download the APM Log File Analyser **for Windows XP** from Page 1 of the RCGroups thread.
 
 .        http://www.rcgroups.com/forums/showthread.php?t=2151318&pp=10
 
