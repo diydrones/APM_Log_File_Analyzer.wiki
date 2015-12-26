@@ -1,8 +1,13 @@
 **Installing On Windows 7 or higher.**
 
 For Windows 7 or higher users installation is simple, just download and install the program and allow it to update.
-The installation files can be found TODO here:
+The installation files can be found here:
 
+.       http://www.rcgroups.com/forums/showthread.php?t=2151318&pp=10
+
+.        Watch this video 
+.        [Video - Installing on Windows 7 or above](https://youtu.be/mFM_17EaMhY)
+___
 **Installing on Window XP**
 
 _Microsoft have not supported Windows XP while using the Click Once installer for some time so for XP we need to take a different approach when setting up the APM Log File Analyser_
