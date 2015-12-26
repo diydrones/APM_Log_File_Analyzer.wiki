@@ -34,7 +34,7 @@ From a fresh install of Windows XP you must install the following updates manual
 * Download the APM Log File Analyser **for Windows XP** from Page 1 of the RCGroups thread.
 
 .        http://www.rcgroups.com/forums/showthread.php?t=2151318&pp=10
-___
+
 .        Watch this video
 .        [Video - Installing XP Version so that it will update automatically.](https://youtu.be/FI8cISyqA1c)
 
