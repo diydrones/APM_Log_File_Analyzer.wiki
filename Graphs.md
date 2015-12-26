@@ -11,7 +11,7 @@ Detailed towards the top of the text based analysis are the fail safe settings f
 
 ![FailSafe Settings](http://apmloganalyser.x10host.com/Documentation/FailSafe Settings.jpg)
 
-As we look down the code we can see the activation of the Battery FailSafe.
+As we look down the text based analysis we can see the activation of the Battery FailSafe.
 
 ![FailSafe Settings](http://apmloganalyser.x10host.com/Documentation/Battery Fail Safe - Text.jpg)
 
