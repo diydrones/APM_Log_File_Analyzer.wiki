@@ -16,6 +16,8 @@ At the bottom of the text based analysis we can see a power summary.
 
 I think most of the information in the power summary is self explanatory except perhaps Eff (mA/Min). This is the Overall Flight Efficiency and is measured as mA used per minute of flight, this is a first glance at understand the flight efficiency of a model. If flight efficiency is important to you then consider completing a Auto Mission where the same circuit is performed many times within the one mission, each time with the flight speed increase by a few meters per second. The analyser will break down this flight into Auto Mission steps and detail the efficiency for each of those steps /flight speeds. Using this method it is possible to understand your most efficient flight speed to be used for your RTL flight speed or can be used during missions to get you to a particular place in the most efficient manner. 
 
+![FailSafe Settings](http://apmloganalyser.x10host.com/Documentation/Auto Efficieny.jpg)
+
 For more detailed information, you can view the Power Analysis Graph.
 
 ![FailSafe Settings](http://apmloganalyser.x10host.com/Documentation/Power Chart.jpg)
