@@ -1,17 +1,12 @@
-The main analysis of the APM Log File Analyser is to detail each event, as they occurred as a text readout.
+Depending on the hardware available your power distribution and consumption can be monitored and recorded within the log files created by APM:Copter
 
-However, some details are better presented as a graph so you can clearly understand the details.
+Where information is available the APM Log File Analyser will attempt to review this information and summaries it along with point out any issues found.
 
-At the time of writing there are 4 graphs available, Power, Vibration, GPS and Attitude. 
-
-**Power Graph**
-The power graph can be useful when an ERROR such as "ERROR: Battery Fail Safe Occurred." is reported on the main text based analysis. In the following example the failed safe was set to RTL, and using the graph we can see why the fail safe was activated.
-
-Detailed towards the top of the text based analysis are the fail safe settings for the flight being analysed.
+Also worth noting is that towards the top of the text based analysis are the fail safe settings for the flight being analysed, these are often important when reviewing power issues. For example, they may help you understand why RTL was automatically activated, or understand at what state the power system needs to be in to activate a FailSafe.
 
 ![FailSafe Settings](http://apmloganalyser.x10host.com/Documentation/FailSafe Settings.jpg)
 
-As we look down the text based analysis we can see the activation of the Battery FailSafe.
+If a Power FailSafe is activated then it will be recorded in the logs and detail in the text based analysis, for example:
 
 ![FailSafe Settings](http://apmloganalyser.x10host.com/Documentation/Battery Fail Safe - Text.jpg)
 
