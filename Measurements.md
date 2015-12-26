@@ -1,4 +1,4 @@
-The Log file can create a lot of data, and as always you should carefully consider the amount of data you need to collect.
+The Log file can contain a lot of data, and as always you should carefully consider the amount of data you need to collect.
 
 Assuming you have the GPS data enabled then the APM Log Analyser will calculate the Distance travelled and the maximum distance from the pilot. This can be see like this:
 
