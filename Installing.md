@@ -30,3 +30,8 @@ From a fresh install of Windows XP you must install the following updates manual
 * Install .Net v4.0
 
 .        https://www.microsoft.com/en-gb/download/details.aspx?id=17718
+
+* Install the APM Log File Analyser **for Windows XP**
+
+.        http://www.rcgroups.com/forums/showthread.php?t=2151318&pp=10
+
