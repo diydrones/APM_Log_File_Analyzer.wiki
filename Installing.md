@@ -1,4 +1,4 @@
-**Installing On Windows 7 or higher.**
+**Installing On Windows 7 or higher.**.
 
 For Windows 7 or higher users installation is simple, just download and install the program and allow it to update.
 The installation files can be found here:
